@@ -1,0 +1,12 @@
+@import './base.css';
+* {
+  box-sizing: border-box;
+}
+.container {
+  width: 1300px;
+  margin: 0 auto;
+  /* border: solid 4px red; */
+}
+main {
+  font-family: 'Roboto', sans-serif;
+}
